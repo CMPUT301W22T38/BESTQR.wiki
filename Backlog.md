@@ -129,14 +129,23 @@ US 07.04.01
 ### Privacy
 
 US 08.01.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 27 17 PM" src="https://user-images.githubusercontent.com/44155345/153957073-2d49a141-2527-4234-8bf8-506c86124ca0.png">
+
 
 US 08.02.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 27 36 PM" src="https://user-images.githubusercontent.com/44155345/153957103-e04ce1f7-3efe-4cb8-9bb8-a3a1afb64240.png">
 
 
 ### Owner
 
 US 09.01.01 
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 28 41 PM" src="https://user-images.githubusercontent.com/44155345/153957231-f66e6162-fef5-490c-960b-8128cb02203b.png">
+
 
 US 09.02.01 
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 28 57 PM" src="https://user-images.githubusercontent.com/44155345/153957270-6b2665ca-dbe7-481b-9ce3-1ceac82eadb5.png">
+
 
 US 09.03.01 
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 29 14 PM" src="https://user-images.githubusercontent.com/44155345/153957311-e7760be7-0927-420b-873b-a27c070c8de4.png">
+
