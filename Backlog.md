@@ -3,6 +3,7 @@
 * Story points are assigned according to the Fibonacci(1, 2, 3, 5, 8, 13). Tasks that exceed 13 points are broken down to reduce the burden.
 * Risk levels are assigned on a scale of low, medium, and high.
 * The definition of risk is an uncertain event or set of events that may affect the objectives of a project and contribute to its success or failure.
+* Half-way-checkpoint milestone with due date is created to know which stories will be released for the half-way checkpoint.
 
 
 ## Issue Records
