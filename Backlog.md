@@ -41,8 +41,12 @@ US 01.05.01
 
 
 US 01.06.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 2 52 48 PM" src="https://user-images.githubusercontent.com/44155345/153952715-06545d21-bb74-4f57-9322-3e960ebc5c38.png">
+
 
 US 01.07.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 2 53 26 PM" src="https://user-images.githubusercontent.com/44155345/153952781-0700c8a2-0615-42b3-82e0-d2aedeba1bf6.png">
+
 
 
 ### Game QR Codes
