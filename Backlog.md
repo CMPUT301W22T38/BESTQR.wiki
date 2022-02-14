@@ -1,4 +1,9 @@
 # Project part 2 -Backlog-
+* Story points and risk levels will be  updated periodically in the future.
+* Story points are assigned according to the Fibonacci(1, 2, 3, 5, 8, 13). Tasks that exceed 13 points are broken down to reduce the burden.
+* Risk levels are assigned on a scale of low, medium, and high.
+* The definition of risk is an uncertain event or set of events that may affect the objectives of a project and contribute to its success or failure.
+
 
 ## Issue Records
 
