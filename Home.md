@@ -6,7 +6,7 @@
 |Yusuke Yamashiro|yamashir|
 |Evan Rogers|ejrogers|
 |Yang Jingtong|jyang9|
-| | |
+|Seiver Bredeson| |
 
 
 # Project Milestones
