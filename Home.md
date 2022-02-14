@@ -1,6 +1,6 @@
 # Members
 |Name|CCID|
-|----------------|----------------|
+|:------------:|:---------------:|
 |Charles Aina|aina1|
 |Jay Park|youngcha|
 |Yusuke Yamashiro|yamashir|
