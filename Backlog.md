@@ -75,17 +75,21 @@ US 02.05.01
 ### Player QR Codes
 
 US 03.01.01
-
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 09 19 PM" src="https://user-images.githubusercontent.com/44155345/153954854-2921aeb4-e18e-4676-9732-9cc4ddd6b3e2.png">
 
 
 US 03.02.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 09 47 PM" src="https://user-images.githubusercontent.com/44155345/153954920-c888438c-56ec-41c7-9327-9fd4c2f6b7c1.png">
 
 
 ### Player profile
 
 US 04.01.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 10 11 PM" src="https://user-images.githubusercontent.com/44155345/153954960-56e7615b-c31b-42eb-b73d-6d15bea5f47a.png">
+
 
 US 04.02.01 
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 10 34 PM" src="https://user-images.githubusercontent.com/44155345/153955021-ffd2d797-b59e-4543-b7ea-bc0c4c65e546.png">
 
 
 ### Searching
