@@ -7,7 +7,7 @@
 <img src="https://user-images.githubusercontent.com/97616453/153954906-d67f1e97-424d-48fb-899e-59804ea98224.jpg" width="566" height="733">
 
 
-# Comments
+## Comments
 * The diagram was done collaboratively by the entire team 
 * Contributions  most importantly from - jaypark-uofa and charles01a1
 * This diagram was generated using an Online CRC Maker
