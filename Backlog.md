@@ -8,7 +8,7 @@
 ## Issue Records
 Kanban board can be found [here](https://github.com/CMPUT301W22T38/BESTQR/projects/1)
 
-Risk [Low](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Arisk-low)[Medium](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Arisk-medium) 
+Risk [[Low risk]](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Arisk-low)[[Medium risk]](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Arisk-medium) [[High risk]](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Arisk-high)
 
 ### Player
 
