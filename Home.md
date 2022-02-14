@@ -1,5 +1,5 @@
 # Project Milestones
   * Project 2 Deliverables
-    * CRC CARDS
+    * CRC Cards
     * Storyboard
     * Product Backlog
