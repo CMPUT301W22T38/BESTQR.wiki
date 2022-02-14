@@ -1,6 +1,6 @@
 * The diagram was done collaboratively by the entire team 
 * Contributions  most importantly from - jaypark-uofa and charles01a1
-* This diagram was generated using aN Online CRC Maker
+* This diagram was generated using an Online CRC Maker
 
 ***
 <img src="https://user-images.githubusercontent.com/97616453/153954903-b11ca2b2-4790-427d-bb14-8971aa67d518.jpg" width="566" height="733">
