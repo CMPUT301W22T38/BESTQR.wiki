@@ -6,6 +6,7 @@
 
 
 ## Issue Records
+Kanban board can be found [here](https://github.com/CMPUT301W22T38/BESTQR/projects/1)
 
 ### Player
 
