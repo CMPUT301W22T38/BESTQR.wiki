@@ -12,7 +12,9 @@ Kanban board can be found [here](https://github.com/CMPUT301W22T38/BESTQR/projec
 Story points : [[1](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Astory-point-1)]  [[2](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Astory-point-2)]  [[3](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Astory-point-3)]  [[5](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Astory-point-5)]  [[8](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Astory-point-8)]  [[13](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Astory-point-13)]
 
 Risk: [[Low](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Arisk-low)] [[Medium](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Arisk-medium)]  [[High](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Aopen+label%3Arisk-high)]
-[[Half-way-checkpoint ](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aopen+is%3Aissue+milestone%3AHalf-way-Check-point)]
+
+[[Half-way Checkpoint ](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aopen+is%3Aissue+milestone%3AHalf-way-Check-point)]
+[[Final Checkpoint](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone)]
 # 
 
 
