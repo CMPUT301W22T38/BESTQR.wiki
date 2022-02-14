@@ -1,7 +1,7 @@
 # Members
 |Name|CCID|
 |----------------|----------------|
-|||
+|Yusuke Yamashiro|yamashir|
 |||
 |||
 |||
