@@ -95,24 +95,35 @@ US 04.02.01
 ### Searching
 
 US 05.01.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 22 28 PM" src="https://user-images.githubusercontent.com/44155345/153956472-c0d94c2c-c4a5-4290-bddf-03ff5b84b707.png">
+
 
 US 05.02.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 22 56 PM" src="https://user-images.githubusercontent.com/44155345/153956530-92211f5a-6d57-47ae-8431-f5000cf87ced.png">
 
 
 ### Location
 
 US 06.01.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 23 15 PM" src="https://user-images.githubusercontent.com/44155345/153956573-b0e79c09-8afb-4cac-9592-112ee9cb7dcf.png">
 
 
 ### Scoring
 
 US 07.01.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 23 54 PM" src="https://user-images.githubusercontent.com/44155345/153956634-ab3bfe69-733d-4a5c-a1f6-b37cf2c37903.png">
+
 
 US 07.02.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 24 18 PM" src="https://user-images.githubusercontent.com/44155345/153956670-b57c7499-537a-491f-9b42-e27e83a157e7.png">
+
 
 US 07.03.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 24 36 PM" src="https://user-images.githubusercontent.com/44155345/153956711-165c0245-6ec1-4410-ae56-12f742c8b281.png">
+
 
 US 07.04.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 24 53 PM" src="https://user-images.githubusercontent.com/44155345/153956751-be6b7662-d88a-4732-88ce-bf55d9fdf424.png">
 
 
 ### Privacy
