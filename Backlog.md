@@ -52,7 +52,8 @@ US 01.07.01
 ### Game QR Codes
 
 US 02.01.01
-<img width="1236" alt="Screen Shot 2022-02-14 at 2 52 48 PM" src="https://user-images.githubusercontent.com/44155345/153953396-c9eb63eb-cf9b-4c80-9326-781226f094ca.png">
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 06 30 PM" src="https://user-images.githubusercontent.com/44155345/153954505-e85bdf5a-3e47-43f6-9a47-a8d4459f38d7.png">
+
 
 
 US 02.02.01
