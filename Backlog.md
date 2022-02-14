@@ -52,19 +52,30 @@ US 01.07.01
 ### Game QR Codes
 
 US 02.01.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 2 52 48 PM" src="https://user-images.githubusercontent.com/44155345/153953396-c9eb63eb-cf9b-4c80-9326-781226f094ca.png">
+
 
 US 02.02.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 2 58 53 PM" src="https://user-images.githubusercontent.com/44155345/153953503-e809f904-eabd-465c-9a96-0dfafedebbe7.png">
+
 
 US 02.03.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 00 40 PM" src="https://user-images.githubusercontent.com/44155345/153953761-7211a13b-c931-48a2-9f6b-47cfe649ca00.png">
+
 
 US 02.04.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 01 19 PM" src="https://user-images.githubusercontent.com/44155345/153953847-16e0a7f4-d1e5-4e75-8e42-d52afff53ffe.png">
+
 
 US 02.05.01
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 03 18 PM" src="https://user-images.githubusercontent.com/44155345/153954086-6af487fe-b5bc-4c4a-b85d-fddd84f34f7f.png">
 
 
 ### Player QR Codes
 
 US 03.01.01
+
+
 
 US 03.02.01
 
