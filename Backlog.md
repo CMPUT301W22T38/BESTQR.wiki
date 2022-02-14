@@ -129,7 +129,7 @@ US 07.04.01
 ### Privacy
 
 US 08.01.01
-<img width="1236" alt="Screen Shot 2022-02-14 at 3 27 17 PM" src="https://user-images.githubusercontent.com/44155345/153957073-2d49a141-2527-4234-8bf8-506c86124ca0.png">
+<img width="1236" alt="Screen Shot 2022-02-14 at 3 30 23 PM" src="https://user-images.githubusercontent.com/44155345/153957509-771fd40d-e582-452b-8074-93caf4cacbf2.png">
 
 
 US 08.02.01
