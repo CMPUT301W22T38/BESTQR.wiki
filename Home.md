@@ -1,5 +1,5 @@
 # Project Milestones
   * Project 2 Deliverables
-    * CRC Cards
+    * [CRC](https://github.com/CMPUT301W22T38/BESTQR/wiki/CRC-Cards-Page)
     * Storyboard
     * Product Backlog
