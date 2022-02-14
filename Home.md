@@ -4,8 +4,8 @@
 |Charles Aina|aina1|
 |Jay Park|youngcha|
 |Yusuke Yamashiro|yamashir|
-| | |
-| | |
+|Evan Rogers|ejrogers|
+|| |
 | | |
 
 
