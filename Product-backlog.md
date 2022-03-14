@@ -25,14 +25,17 @@ Risk: [[Low](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Ao
 
 US 01.01.01
 
+<img width="822" alt="Screen Shot 2022-03-14 at 10 29 36 AM" src="https://user-images.githubusercontent.com/44155345/158217388-88100a20-cd16-4b85-9a3d-f4b70ca4f1bf.png">
 
 
 US 01.02.01
 
+<img width="822" alt="Screen Shot 2022-03-14 at 10 29 57 AM" src="https://user-images.githubusercontent.com/44155345/158217448-8f4209f2-78e1-4c70-94b3-078ce50ce5d4.png">
 
 
 US 01.03.01
 
+<img width="822" alt="Screen Shot 2022-03-14 at 10 30 17 AM" src="https://user-images.githubusercontent.com/44155345/158217515-eaf61294-335f-4324-a232-32fb0d943de8.png">
 
 
 US 01.04.01
