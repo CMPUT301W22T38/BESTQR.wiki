@@ -14,4 +14,9 @@
     * [Product Backlog](https://github.com/CMPUT301W22T38/BESTQR/wiki/Backlog)
     * [CRC](https://github.com/CMPUT301W22T38/BESTQR/wiki/CRC-Cards-Page)
     * [Storyboard](https://github.com/CMPUT301W22T38/BESTQR/wiki/Storyboard-page)
-    
+
+  * Project 3 Deliverables
+    * [Product Backlog](https://github.com/CMPUT301W22T38/BESTQR/wiki/Product backlog)
+    * [UML](https://github.com/CMPUT301W22T38/BESTQR/wiki/UML)
+    * [Storyboard](https://github.com/CMPUT301W22T38/BESTQR/wiki/storyboard)
+
