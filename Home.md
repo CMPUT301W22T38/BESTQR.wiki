@@ -16,7 +16,7 @@
     * [Storyboard](https://github.com/CMPUT301W22T38/BESTQR/wiki/Storyboard-page)
 
   * Project 3 Deliverables
-    * [Product Backlog](https://github.com/CMPUT301W22T38/BESTQR/wiki/Product backlog)
+    * [Product Backlog](https://github.com/CMPUT301W22T38/BESTQR/wiki/Product-backlog)
     * [UML](https://github.com/CMPUT301W22T38/BESTQR/wiki/UML)
     * [Storyboard](https://github.com/CMPUT301W22T38/BESTQR/wiki/storyboard)
 
