@@ -17,3 +17,134 @@ Risk: [[Low](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Ao
 # 
 
 # Kanban Board (2022.03.14)
+
+<img width="1479" alt="Screen Shot 2022-03-14 at 10 24 53 AM" src="https://user-images.githubusercontent.com/44155345/158216542-45b4a0d4-021e-4e92-be0b-555d06a675f3.png">
+
+
+### Player
+
+US 01.01.01
+
+
+
+US 01.02.01
+
+
+
+US 01.03.01
+
+
+
+US 01.04.01
+
+
+US 01.05.01
+
+
+US 01.06.01
+
+
+
+US 01.07.01
+
+
+
+
+### Game QR Codes
+
+US 02.01.01
+
+
+
+
+US 02.02.01
+
+
+
+US 02.03.01
+
+
+
+US 02.04.01
+
+
+
+US 02.05.01
+
+
+
+### Player QR Codes
+
+US 03.01.01
+
+
+
+US 03.02.01
+
+
+
+### Player profile
+
+US 04.01.01
+
+
+US 04.02.01 
+
+
+
+### Searching
+
+US 05.01.01
+
+
+
+US 05.02.01
+
+
+
+### Location
+
+US 06.01.01
+
+
+
+### Scoring
+
+US 07.01.01
+
+
+
+US 07.02.01
+
+
+
+US 07.03.01
+
+
+
+US 07.04.01
+
+
+
+### Privacy
+
+US 08.01.01
+
+
+
+US 08.02.01
+
+
+
+### Owner
+
+US 09.01.01 
+
+
+
+US 09.02.01 
+
+
+
+US 09.03.01 
+
