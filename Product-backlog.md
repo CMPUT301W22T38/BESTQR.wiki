@@ -5,9 +5,6 @@
 * Story points are assigned according to the Fibonacci(1, 2, 3, 5, 8, 13). Tasks that exceed 13 points are broken down to reduce the burden.
 * Risk levels are assigned on a scale of low, medium, and high.
 
-# Issue Record
-
-# Kanban Board (2022.03.14)
 ## Issue Records
 Kanban board can be found [here](https://github.com/CMPUT301W22T38/BESTQR/projects/1)
 
@@ -18,3 +15,5 @@ Risk: [[Low](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Ao
 [[Half-way Checkpoint ](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aopen+is%3Aissue+milestone%3AHalf-way-Check-point)]
 [[Final Checkpoint](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone)]
 # 
+
+# Kanban Board (2022.03.14)
