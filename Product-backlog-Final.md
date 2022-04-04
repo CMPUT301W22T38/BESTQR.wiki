@@ -17,3 +17,6 @@ Risk: [[Low](https://github.com/CMPUT301W22T38/BESTQR/issues?q=is%3Aissue+is%3Ao
 # 
 
 # Kanban Board (2022.04.04)
+
+<img width="1477" alt="Screen Shot 2022-04-04 at 4 12 18 PM" src="https://user-images.githubusercontent.com/44155345/161641478-464fecd9-9664-4178-9fa9-345a0ec8320d.png">
+
