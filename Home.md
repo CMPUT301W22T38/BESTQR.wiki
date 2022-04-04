@@ -20,3 +20,8 @@
     * [UML](https://github.com/CMPUT301W22T38/BESTQR/wiki/UML)
     * [Storyboard](https://github.com/CMPUT301W22T38/BESTQR/wiki/storyboard)
 
+* Project 3 Deliverables
+    * [Product Backlog](https://github.com/CMPUT301W22T38/BESTQR/wiki/Product-backlogFinal)
+    * [UML](https://github.com/CMPUT301W22T38/BESTQR/wiki/UMLFinal)
+    * [Storyboard](https://github.com/CMPUT301W22T38/BESTQR/wiki/storyboardFinal)
+
