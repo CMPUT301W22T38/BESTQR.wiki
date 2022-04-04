@@ -2,5 +2,6 @@
 
 
 Here is a pdf of the same file: 
-![UML class](https://user-images.githubusercontent.com/73085118/161618090-b70bf2b7-a979-4332-9214-0a3968789c35.png)
+
+[UML class.pdf](https://github.com/CMPUT301W22T38/BESTQR/files/8412634/UML.class.pdf)
 
